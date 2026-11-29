@@ -95,12 +95,12 @@ def main():
     for file,sha in SOURCES.items():
         assert hashlib.sha256((BASE/'models'/file).read_bytes()).hexdigest()==sha
     OUT.mkdir(exist_ok=True)
-    cells=[]; records=[]; checks=[]
+    cells=[]; fine=[]; checks=[]
     for plant,wdev,wval,dy in [('PG',.18,.30,.08),('EB',.05,.12,.008)]:
         for split,width,shift in [('dev',wdev,0.),('validation',wval,-dy),('validation',wval,dy)]:
-            c,d,rows=trajectories(plant,width,shift,1)
-            c2,d2,_=trajectories(plant,width,shift,2)
-            records+=rows
+            c,d,_=trajectories(plant,width,shift,1)
+            c2,d2,rows=trajectories(plant,width,shift,2)
+            fine.extend(rows)
             for p in [.2,.5,.8]:
                 a=summarize(plant,width,shift,split,c,d,p)
                 b=summarize(plant,width,shift,split,c2,d2,p)
@@ -112,10 +112,6 @@ def main():
                     first_agree=a['first_thermal']==b['first_thermal'] and a['first_joint']==b['first_joint']))
     write_csv('active_cells.csv',cells);write_csv('active_refinement.csv',checks)
     # Use refined trajectories as the inputs represented by active_cells.csv.
-    fine=[]
-    for plant,wdev,wval,dy in [('PG',.18,.30,.08),('EB',.05,.12,.008)]:
-        for width,shift in [(wdev,0.),(wval,-dy),(wval,dy)]:
-            fine+=trajectories(plant,width,shift,2)[2]
     write_csv('active_branch_costs.csv',fine)
 
 if __name__=='__main__':

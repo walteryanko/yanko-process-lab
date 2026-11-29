@@ -1,0 +1,12 @@
+; Exact completion of the square, including zero weights. Over all real numbers.
+(set-logic QF_NRA)
+(declare-const x Real)
+(declare-const y Real)
+(declare-const a Real)
+(declare-const b Real)
+(declare-const u Real)
+(define-fun sq ((v Real)) Real (* v v))
+(assert (not (= (- (* (+ x y) (+ (* x (sq (- u a))) (* y (sq (- u b)))))
+                   (* x y (sq (- a b))))
+                (sq (- (* (+ x y) u) (* x a) (* y b))))))
+(check-sat)

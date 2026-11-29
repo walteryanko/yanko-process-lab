@@ -1,0 +1,10 @@
+; Nonnegative conditional advantages imply that only their common mass is needed.
+(set-logic QF_NRA)
+(declare-const x Real)
+(declare-const y Real)
+(declare-const a Real)
+(declare-const b Real)
+(declare-const k Real)
+(assert (and (<= 0 x) (<= x y) (>= a 0) (>= b 0) (>= (+ a b) k)))
+(assert (< (+ (* x a) (* y b)) (* x k)))
+(check-sat)

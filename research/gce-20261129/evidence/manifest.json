@@ -1,0 +1,323 @@
+{
+  "format": "gce-evidence-1",
+  "packages": [
+    {
+      "name": "benchmarks-01.zip",
+      "sha256": "6edfb25ef01b3b2a5f9c5b9ec3b084b484a8f080fb57ba785fd7a4faca15b129",
+      "files": {
+        "supplements/benchmarks/results/audit.json": "5cbd5ece800b174da09714257993a8c10cb712550b6569526eabb2e811bb662b",
+        "supplements/benchmarks/results/binary_exact_rationals.csv": "71aa750bde386c933d9140497ea143bf75d32bebab5dd9c38f008eef6fba2d13",
+        "supplements/benchmarks/results/binary_oracle_decomposition.csv": "75502abc283ef760cbd3a419eb07cd36d48750d7f76de460893b8a80e409dd2a",
+        "supplements/benchmarks/results/binary_paired_validation.csv": "c7e68ce4e35e674814a0956d6dbdfc3c64a63dd7b785573780df9058e16290f7",
+        "supplements/benchmarks/results/binary_pareto.csv": "e68de6bbc0cc9fbfb7e6d3b3bccc2d97791e6bf0c729a46ffdc5c873a68c06f1",
+        "supplements/benchmarks/results/binary_policy_tree_D1.csv": "ed277631fe9caf967fb9354b3305d0909c49c87682e68a22309120bc620740aa",
+        "supplements/benchmarks/results/binary_runtime.csv": "d8a16dc155abc2af29419a23c6ff7452935329eb32420053c703d01eace301c6",
+        "supplements/benchmarks/results/binary_stages.csv": "8e44688a94d2009c5b0c99290582591edd41888926eebfa6ff4a7a3fc9f96cc6",
+        "supplements/benchmarks/results/binary_totals.csv": "a7af4a218d620f95a39293757fdff77af382817a1558a9675336addc89243707"
+      }
+    },
+    {
+      "name": "benchmarks-02.zip",
+      "sha256": "f285b0ab820bacb22df0004aa11a84ec8c3ef77cc05318629218611bc879ae0d",
+      "files": {
+        "supplements/benchmarks/results/binary_validation_episodes.npz": "acb9fd175ec9dedaacfa25847e127b1e8a25eaecfae734ae1b43a637d81d2841"
+      }
+    },
+    {
+      "name": "benchmarks-03.zip",
+      "sha256": "87dee05202c159512ab5b1c9d893fc5927e093ea07609323a96e76c5af36876c",
+      "files": {
+        "supplements/benchmarks/results/gaussian_overlap.csv": "f07f03981d8045ac6a884e635157777764e8773ca62920a48331f95ce8c4460e",
+        "supplements/benchmarks/results/gaussian_probe.csv": "649c660c99c5efca709cfbc0fc09bdf34a62227bd692e0b6775b84bf86821970",
+        "supplements/benchmarks/results/lqg_direction.csv": "660e088b38f008ffd53f0386c1ddf97cf839034204378cf52daaa21ad7901aff",
+        "supplements/benchmarks/results/threshold_counterexamples.csv": "7f90dda8c5319da7f2312fe7761dc18bf0f5ab37f32347b39fc196f7db283705",
+        "supplements/benchmarks/results/threshold_noise_decisions.csv": "3e75ea5fe2a2b0388e1af22ae20c0c0c529af5466454ba09856fa5ae2117a041",
+        "supplements/benchmarks/results/threshold_noise_sweep.csv": "7d8b1b0f16f76632d8d77b2b9d4b186696db9f718c765897c3bbdce6fc8ff45c",
+        "supplements/benchmarks/results/threshold_vector.csv": "0dfac6f3ef38f4ddbb73f6f1034c1bce81094efef6fd693b5bf4b125697f45cc",
+        "supplements/benchmarks/scenarios.json": "d828be9cdef6df4aadb0f2d950ee203c647959d1b296cf224fc8c3f4a91ccd60"
+      }
+    },
+    {
+      "name": "historical_audit-01.zip",
+      "sha256": "22da8e1081e86fbf19250362b531769857fdddb0d94dd60e377c34a1207d7255",
+      "files": {
+        "supplements/historical_audit/protocolo_ponte_eb.json": "deef4c76174dd10042adb581920e228195a8c068c25c4a393509eef319a708de",
+        "supplements/historical_audit/resultados/aliquota_alternativas.csv": "fe89d6d5cf3f600baf497eaf0882bbaa76410c2c9264550711499604c1759771",
+        "supplements/historical_audit/resultados/aliquota_estagios.csv": "df4c0a10df402a4799264cd901522ef9afb6441d66da79aed846d61a011d3e9b",
+        "supplements/historical_audit/resultados/aliquota_verificacao.json": "16d8cebff02625363aaba6e508b68658a930ea68cfcff9a2a830f123168c243b",
+        "supplements/historical_audit/resultados/eb22_H16_NMPC40_recontado.csv": "67e317ba420c5a3802b9d2a39d3137c5ce53aa6fb17dea08877481edd8064af5",
+        "supplements/historical_audit/resultados/eb22_comparacao_NMPC40_agregados.csv": "3e266958d5751c63655d74c3a6f2a81e85db5776379525ef10cf875cb4751832",
+        "supplements/historical_audit/resultados/eb22_recontagem.csv": "11e42f8770b5d0ba3df7fca4c86445f10f2f72dc09e8bedaa7e4f33ac0419a8b",
+        "supplements/historical_audit/resultados/eb26_maximo_oito.csv": "248948a8f4ab65115a00f718bc95c99a6302d0180cb8479c8566b3f0101c5ab1",
+        "supplements/historical_audit/resultados/eb26_recontagem.csv": "e65c202f6959630d971b4b30d4c277f4c30f4d07b6a80d2bfa8616f546d55783",
+        "supplements/historical_audit/resultados/hashes_entradas.csv": "f96e749f4b4a5dd64aeac3c486d5c77823c918602fca23794571474f23e1fdc6",
+        "supplements/historical_audit/resultados/manifestos_22nov.csv": "61b89075cf91cb1902f6bf803734bc2a3af18bf739de8471fc0077f01a48e202",
+        "supplements/historical_audit/resultados/outubro_metricas.csv": "f01e8cb6135d51920b6b89a35dec9decedc24a414fd36f943e4dfb5593ebd204",
+        "supplements/historical_audit/resultados/pg22_recontagem.csv": "c554c749498f84262e261e1b021bae65cb20ef690b75faf3903c8593988718cf",
+        "supplements/historical_audit/resultados/pg22_reserva_recontada.csv": "9032948bb216a1a4e53be9810f5d5a26b082f19c06e30f4908d9d3612d184aed",
+        "supplements/historical_audit/resultados/pg26_ic_em_blocos.csv": "e7577e8d93064df663a9190a87eba3f7ac8a31ec31293f45ec212f5b7ee4914a",
+        "supplements/historical_audit/resultados/pg26_recontagem.csv": "2b9795b1368d9fe86fb3175cc71cd27200ddea275a03a92b4c9b7fc03b2ae208",
+        "supplements/historical_audit/resultados/ponte_eb_contrastes.csv": "ac7065da5d21df74379426fd4d4ff5696038ff977d08a50d26d364f04d5918c5",
+        "supplements/historical_audit/resultados/ponte_eb_episodios.csv": "57744bf2e5c2d8d1173b7a2417d0e336286e4701a2aa1869a812fd043a35ddce",
+        "supplements/historical_audit/resultados/ponte_eb_execucao.json": "0242ea279402a911fb2139e3332bf0c4a9dc1a6655705b2057157e91fb4c4ab4",
+        "supplements/historical_audit/resultados/ponte_eb_ic.csv": "801f1e80eddcbd01563c3d5d76e3e6f05f8a1c42780d46397f88fb4d39966fa5",
+        "supplements/historical_audit/resultados/ponte_eb_recursos.csv": "127730e75c5281bcbaf1a8df61957e131f5fe206655aabdb45bfbf812f6db66c",
+        "supplements/historical_audit/resultados/ponte_eb_verificacao_port.csv": "22b86ce7770ba3e42e838dfa8751304a41949e8c5306d935b1b1ed691c54ecf1",
+        "supplements/historical_audit/resultados/reexec_EB-completo.csv": "04bea8157c3e7ba07635090033dab5834187685f3e6a4a3dd267094ed1296b88",
+        "supplements/historical_audit/resultados/reexec_EB-completo.json": "2b7fa9f9676fb9735799d15501e63a8319eb9fd9e0f8e77021bf4c65e0c6aa7a",
+        "supplements/historical_audit/resultados/reexec_EB.csv": "c94e4670cbcefbfa6e6297a5a3c3a5e91834cb058622a67e70c8cec08aa7c92e",
+        "supplements/historical_audit/resultados/reexec_EB.json": "b31a7bdb8d4d21edf3ec14a03c53a92fecc66ebdd5fa9abc881b71d4ac6ab2c1",
+        "supplements/historical_audit/resultados/reexec_PG.csv": "07f4c7ec7cd4625973123e581acaea03266298a65c9b20a588eaae71223c43ef",
+        "supplements/historical_audit/resultados/reexec_PG.json": "b2da63054b34a27a0d9edc8abf1891c3e1df226f691e05c322639df42fc030b0"
+      }
+    },
+    {
+      "name": "math-01.zip",
+      "sha256": "5f5274773ae92ae452c50b14cb91da03557641bb974a016de370ef146853094f",
+      "files": {
+        "supplements/math/resultados/central_prior_asymptotics.csv": "01f964b89b10c9be43aa072b96ac0c2f9a28a2c0ee450b903414ca8eff6478d5",
+        "supplements/math/resultados/cstr_independent_validation.csv": "27b2dbbe1c43fdabebc7ea598a75a21d72a3a867602d35cafe72a59d73e5589c",
+        "supplements/math/resultados/cstr_schedules.csv": "c6b0607d842ec19c7941a79ae468cd90045c702ec88bef6d734bbdb7dc50114c",
+        "supplements/math/resultados/curvature_grid.csv": "6796bd4fcfb1a56e2311969dd56bcb3f2ea0c3d682afe6e5a6ce16b296c7411a",
+        "supplements/math/resultados/curvature_verification.json": "ce3856724071fd42408900d7e7875446b822ce306c6f76651e72c264a1e3d2e2",
+        "supplements/math/resultados/gaussian_envelopes.csv": "dc800e8a404d296ef83e783c78ea58557dbca03a405f920de1bfa6b17acdc643",
+        "supplements/math/resultados/prior_complementarity.csv": "13b6aee7580fa853dfaa900543e31b532a2d4a710ae129a3edf47e307f4a6576",
+        "supplements/math/resultados/rare_prior_asymptotics.csv": "01ee62fd1f0b88d260b29aa98b99e2a64d050367e219e43959491341afa3d4dd",
+        "supplements/math/resultados/single_inflection.csv": "2b541d131a883c6ae9e01f65817977ce99d42d7da4c82d166b3441a8eb2bd7e4",
+        "supplements/math/resultados/summary.json": "7d2532cfcd58e9b72e75082a7575c807045d6196d892f1d6036a467b79f2a0e5"
+      }
+    },
+    {
+      "name": "reactors-01.zip",
+      "sha256": "a3b616402459472294747c0ccaad1704e8c15a82bc75c989a84f46e7009b5b3a",
+      "files": {
+        "supplements/reactors/inventory_appendix/empty.csv": "5093bc6a4c67faa555049641068e3ffc2df735a2a6d5abe0d57b5eea6d43ba74",
+        "supplements/reactors/inventory_appendix/inventories.csv": "059cdab52a771d892f9c19ddae9e0041d61070e38bc609a39d6f3599064aaa26",
+        "supplements/reactors/inventory_appendix/results.csv": "d092b2a1d464f4d2b87dbc301d81200fd04b0a539e373197db473ca63f5ba509",
+        "supplements/reactors/inventory_appendix/run.json": "dfd89937f98b68815a2ccffc60f764414cc5ea8ad01914bb8c8a1a03556c30b2",
+        "supplements/reactors/inventory_appendix/traces/EB_constant_Q_central.npz": "435ad304baca22cc73b8ba2c4340bca71dff2e3fdf4a0227096da2211b708641",
+        "supplements/reactors/inventory_appendix/traces/EB_constant_Q_immediate.npz": "1edd78d5b7e84b0ee0678e833eedfee4d961d8aa66208fa3558744098a2b6161",
+        "supplements/reactors/inventory_appendix/traces/EB_constant_Q_large_feed_down.npz": "235d92c683881add60aea5bebd8b76334f89e2bfb38f3421b76e58e8130556f3",
+        "supplements/reactors/inventory_appendix/traces/EB_constant_Q_long.npz": "b10faaea3d54e948db037a0498213f0aac1ed6531866f57e77ca009398d6adcb",
+        "supplements/reactors/inventory_appendix/traces/EB_constant_Q_pilot.npz": "46077e9b4558d498433f33f39c446e1128c4e488a74cd3d36af7e614b99dfbca"
+      }
+    },
+    {
+      "name": "reactors-02.zip",
+      "sha256": "213e17c814d2f859fb9d5ac3ccfb2248550a962a169ab568de9053daedd9b2c5",
+      "files": {
+        "supplements/reactors/inventory_appendix/traces/EB_constant_Q_servo_down.npz": "afeb817d78ac9c9823788c06923443a074e264e7cd604794e981a74250694c7a",
+        "supplements/reactors/inventory_appendix/traces/EB_constant_Q_servo_up.npz": "474d104792c512af5a86acba8089b9bc41fe58316971b4dd53e702b25f71a115",
+        "supplements/reactors/inventory_appendix/traces/EB_constant_Q_short.npz": "212394cb2857e2ca6101fede4e8d0bdc14c1dc7ab988512bb6ea9755f5301793",
+        "supplements/reactors/inventory_appendix/traces/EB_constant_Q_small_feed_up.npz": "752d3f61320b4450db84f620fcf873e730fed43048c60905319941da136c81cd",
+        "supplements/reactors/inventory_appendix/traces/EB_gradient_Q_central.npz": "1859b2bc390760d1f924a6ee4bf91d1836e75cf4be1a557513262411d5f2d15f",
+        "supplements/reactors/inventory_appendix/traces/EB_gradient_Q_immediate.npz": "e6161ab12b4b1b53580dc54399bc676c8281584bf11a31f6c841c120a56e77e1"
+      }
+    },
+    {
+      "name": "reactors-03.zip",
+      "sha256": "28884d3b1ee7e39ca35425d5096cb67a435cf90aef5a322088bd3867ed42ddbd",
+      "files": {
+        "supplements/reactors/inventory_appendix/traces/EB_gradient_Q_large_feed_down.npz": "02552a0cd43846efae70343600a3cf1f34db1b0beb4df4c6de40f17247d57db6",
+        "supplements/reactors/inventory_appendix/traces/EB_gradient_Q_long.npz": "4b0f0977a11fd3cb01ad806276a3be68f2140b36dca4f1f027a4ae1feb1495f5",
+        "supplements/reactors/inventory_appendix/traces/EB_gradient_Q_pilot.npz": "a30c8976fa02d44425324df2bfa5a90aed41b260b9c9d7863151574a53161aeb",
+        "supplements/reactors/inventory_appendix/traces/EB_gradient_Q_servo_down.npz": "48f8d919f6cfddacc1e74aff093ad176495ec0d3f98df6d16863de73cccf1e8a",
+        "supplements/reactors/inventory_appendix/traces/EB_gradient_Q_servo_up.npz": "3965cabcad327f01dad5da6d61a1f55a02243de07068abe2fd06874657e40a7c",
+        "supplements/reactors/inventory_appendix/traces/EB_gradient_Q_short.npz": "f922ddcf378901dcff8d50802875042c8904bcc3e0539e822801d811e0055148"
+      }
+    },
+    {
+      "name": "reactors-04.zip",
+      "sha256": "b7e99c96bae102a187037e770c851f5e58c56025b6555cd9071c25f32da5d761",
+      "files": {
+        "supplements/reactors/inventory_appendix/traces/EB_gradient_Q_small_feed_up.npz": "8669acfbb41ca338363075e8c5d0304f4b326d5c28e5ee975b3f100f0e7a6138",
+        "supplements/reactors/inventory_appendix/traces/PG_M0_central.npz": "cbf0396ac4e9ca944e04959c60e2edb71d6bdeaef03541200fc4b74f1ef2c714",
+        "supplements/reactors/inventory_appendix/traces/PG_M0_immediate.npz": "5182270c80edc59ed73820fd249a89339174f7187e134237ce8533d9c3b77604",
+        "supplements/reactors/inventory_appendix/traces/PG_M0_large_feed_down.npz": "d6720f3a11f43555c94a3e18df6b683e23120b5c11b9c5abf6b5cba68279ff09",
+        "supplements/reactors/inventory_appendix/traces/PG_M0_long.npz": "95c1ab8bcbd860f83f82f3faf1ce5b348ebac17bc3a538839bfbbd795c7803b0"
+      }
+    },
+    {
+      "name": "reactors-05.zip",
+      "sha256": "5f34dbf07ad11e6761b160cca5f807ae5fc67118275ab5465730d602053de0bc",
+      "files": {
+        "supplements/reactors/inventory_appendix/traces/PG_M0_pilot.npz": "fcb3f23968f07e4e8d95ed558cfd9f9d9888cdf1393ed36faa8740020183f1ca",
+        "supplements/reactors/inventory_appendix/traces/PG_M0_servo_down.npz": "8976eedba24d4ba17e16ffbf4d4919f887118abd3c4d85a1faf25a85df97a556",
+        "supplements/reactors/inventory_appendix/traces/PG_M0_servo_up.npz": "262d2714fc801ed8977e8d5fb60667f353533b3dfc877b7068170fa1d3b26deb",
+        "supplements/reactors/inventory_appendix/traces/PG_M0_short.npz": "8cd15a6145edd88a3980bb087aa2d37263c34fdb54a44ac7e475d940cc9bce1a",
+        "supplements/reactors/inventory_appendix/traces/PG_M0_small_feed_up.npz": "165c2d2b741305c7eabe747cb33e487b3071a7e71d1cdbf67e51aee79d390894",
+        "supplements/reactors/observer_protocol.json": "a7c36d44d99fe3ec640d72b02719940aeb9fc9a930641fdf6967b560f215bfbd",
+        "supplements/reactors/protocol.json": "bdd5609ff7fb311a23c7eda9a61d11c1e5a0058ec96cf2510efff28886f81cfb"
+      }
+    },
+    {
+      "name": "reactors-06.zip",
+      "sha256": "101ccf52ed9ae6e8e2ef76318e563783b27da233e14dc4fa1fb1339a0c444822",
+      "files": {
+        "supplements/reactors/results/action_probabilities.csv": "61a394346576f18590d60e343c9698bfd01d72acae0d9613984deb4e9f69c99c",
+        "supplements/reactors/results/assay_process_noise.csv": "4d7770d62eaf2db1ad325b1b9ab7431ba70d226de5ff6127a6528bf1d2209976",
+        "supplements/reactors/results/decisions.csv": "12adc9340cf0cb994d692569fbf3ee72a41062e5f0f8eb746eb54289e843dd50",
+        "supplements/reactors/results/history.csv": "a020156cd417c12f06ca8990f10edbf6ebf99dc53d69405723831ee30966bddb",
+        "supplements/reactors/results/infeasible.csv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "supplements/reactors/results/mesh_analytic_example.csv": "a807e7611df41f9dde820fbbbe8275bfd0c765e1f4814acedc53afb112ec6477",
+        "supplements/reactors/results/mesh_decision_boundaries.csv": "16f00e2f477aa2e06df64bec1b3cb532cf7c3674a1fe071eff8175893918d43a",
+        "supplements/reactors/results/mesh_reactors.csv": "6454b4f9aa8ba2df629b1fff051f0b157452b6011841601a1476f5ab0f80aee9",
+        "supplements/reactors/results/mesh_run.json": "fd2f41764a91ad32cc1797c0231596348935d7f8af4dc1121d23ce2afc362912",
+        "supplements/reactors/results/mesh_value_checks.csv": "951597517b9c34fa516ced0497f630733e7b27782f3a6709899d23378e7c9642"
+      }
+    },
+    {
+      "name": "reactors-07.zip",
+      "sha256": "691d48f5531d4bd4f627d5e1d49ff865996f37b05adf7dfc444594b34c7cadc2",
+      "files": {
+        "supplements/reactors/results/objective_grid.csv": "c1de62c4fee6e76a717bd24a4627f4aa63df52a8e5cf7da9f72cbbbd34b2fc01"
+      }
+    },
+    {
+      "name": "reactors-08.zip",
+      "sha256": "6ab6e4680f2b8fa6f76e4c539ed2e7e159682d811d22e548ac1452bab0f4dfd7",
+      "files": {
+        "supplements/reactors/results/observer_comparison.csv": "d6cd42a6b185f8377a29145fc64587830101eef33888121360dd6982c40301ad",
+        "supplements/reactors/results/observer_model_checks.csv": "6f733f89206aecf35a5912fb9e2c09f4d8873510e6a791635926bf6d55d8bba9",
+        "supplements/reactors/results/observer_run.json": "d1dbebb7b4d46be8efe0a66f3ec8dd12d6c1f522c8ca1b80c138e7997a4f85ec",
+        "supplements/reactors/results/pg_symmetry_checks.csv": "e9dc52520a959e3bf8f7989f9cd8558d47a6d46f5520d1c8d3ba01b957bd2ade",
+        "supplements/reactors/results/run.json": "cdff35e69241217be32572008ad76e39c59f6eca295ae0f3ae8908b23511f0cc",
+        "supplements/reactors/results/runtime.csv": "9ee088acbe8b75ea7235af95cf8babd04c7ce50e2959d8ded035d19f7c1e5d9d",
+        "supplements/reactors/results/scenario_summary.csv": "79fd4760e1fa63eb427b61e8b5e3f638c51a7fe2caa09799ad38a460d0c5dbf5",
+        "supplements/reactors/results/sensitivity.json": "9e629ee3186f880656299c46a5dbbf038481109b9dfda47964b4501841d8cf4c",
+        "supplements/reactors/results/state_estimation.csv": "af48f6ef909e4e00a16a5798cdad0427ad5ec6dffc6e384abf3c6459e9ee0176",
+        "supplements/reactors/results/traces/EB_constant_Q_exchange_central.npz": "38bd634356d6266de440b17ce1d61c9d76cad664acdc3b9735a1257aa27d649f",
+        "supplements/reactors/results/traces/EB_constant_Q_exchange_immediate.npz": "f051bff2878bd08bfc71aaf7e68d5d695a03fdff7007834e2a0dfe60fc870e84",
+        "supplements/reactors/results/traces/EB_constant_Q_exchange_large_feed_down.npz": "9f386dd7539bb39bc9ee3e9dedd7daf2d70ff3394efb1b365a9b3d6dda77a825",
+        "supplements/reactors/results/traces/EB_constant_Q_exchange_long.npz": "cd45b7eb4d2fa14df57a3faf90511a4dce5e54fccb5dc4952481ab199a36202c"
+      }
+    },
+    {
+      "name": "reactors-09.zip",
+      "sha256": "b7b48f337c17ac74493b0ae9f340e4457990f5cc693d1c97d203bd1d6ca84453",
+      "files": {
+        "supplements/reactors/results/traces/EB_constant_Q_exchange_pilot.npz": "a440d00b82b8492e5a807868f122e08a88aa358dc15f3c74f985670c86986c63",
+        "supplements/reactors/results/traces/EB_constant_Q_exchange_servo_down.npz": "cf3d97f43132c781873d08919ece8cb326a80ff3d6619da8a507c63705d2dd2f",
+        "supplements/reactors/results/traces/EB_constant_Q_exchange_servo_up.npz": "a7b511fbc1e2b1dd0dae74ad4878f51563c1bfbf006139ca37b45645b3286451",
+        "supplements/reactors/results/traces/EB_constant_Q_exchange_short.npz": "85af7a041aa0f7b22a25655ecdda5b4cc260edc94a96d59c28c5712c634c439d",
+        "supplements/reactors/results/traces/EB_constant_Q_exchange_small_feed_up.npz": "f0006663f4b8c7165c8cf196a20393cc1215778e0ff2a201ce3556d78c2951ac",
+        "supplements/reactors/results/traces/EB_constant_Q_thermal_tangent_central.npz": "9cd8f952af5543ba6e0e63252b6b62b807390e4b9c394749248c468646567322"
+      }
+    },
+    {
+      "name": "reactors-10.zip",
+      "sha256": "138136236b34ad5717d78f7ead023e590e4f05cafe8c2b908f098b33035c61a0",
+      "files": {
+        "supplements/reactors/results/traces/EB_constant_Q_thermal_tangent_immediate.npz": "b7e8c7b4898adceb240d865583431ba7fe6b3bb99889316d9915d8be7f580f27",
+        "supplements/reactors/results/traces/EB_constant_Q_thermal_tangent_large_feed_down.npz": "e8c8cb63a07c8c6dfce861d313bc9abc67fe7d5bb5f1586e4347434e60f29d87",
+        "supplements/reactors/results/traces/EB_constant_Q_thermal_tangent_long.npz": "18584b7555710a00f60fcbcea4b33db991a3fff9d1031326e98791d81eed27b2",
+        "supplements/reactors/results/traces/EB_constant_Q_thermal_tangent_pilot.npz": "e1d4d5ae482d0b42a8a0be9136f83bf2a9291cbbae1eb7bc79ee8d899cbde8f4",
+        "supplements/reactors/results/traces/EB_constant_Q_thermal_tangent_servo_down.npz": "eabbf410f9b106f8ca6d4d576901dc69b56cb14b21b692476e5c175f99d4d7f7",
+        "supplements/reactors/results/traces/EB_constant_Q_thermal_tangent_servo_up.npz": "2a2bfad3f9b56c38d5d61708dbc7703d1765deebf0ea9ab9ed9470b7577e0243"
+      }
+    },
+    {
+      "name": "reactors-11.zip",
+      "sha256": "b73b64d38cd7b73e13282bdc11c7ffc2280feddaa606daa84794a730fef1e637",
+      "files": {
+        "supplements/reactors/results/traces/EB_constant_Q_thermal_tangent_short.npz": "1fe3dcb8c992b55a22a77767bec536be88a4e5bff74dd34f23c1f2144ca8c540",
+        "supplements/reactors/results/traces/EB_constant_Q_thermal_tangent_small_feed_up.npz": "4b5169c3f18e2c3eeee5e4098aefdb05b9855d2973fd7bfe439352f4fd4c184f",
+        "supplements/reactors/results/traces/EB_gradient_Q_exchange_central.npz": "1827435abc7c838814298486dc106e5e15a6a6acc56616386a53a3334bfbee6c",
+        "supplements/reactors/results/traces/EB_gradient_Q_exchange_immediate.npz": "6d359ffd338b6854dba6875757859600cbbbb917ab59e625087f73bfe9f6e484",
+        "supplements/reactors/results/traces/EB_gradient_Q_exchange_large_feed_down.npz": "57fcf30fa65789e8c9f3bd9d695d8b0bebcbe901c5167413805795edc1738b6a",
+        "supplements/reactors/results/traces/EB_gradient_Q_exchange_long.npz": "f62ea3c2ee34d4274668c823c863b73b2b981097a790abb6f026c9994e58a8bf"
+      }
+    },
+    {
+      "name": "reactors-12.zip",
+      "sha256": "cfc667869e415ae1ea8aceef70d2fb11e25c091633e3398491932747af83030e",
+      "files": {
+        "supplements/reactors/results/traces/EB_gradient_Q_exchange_pilot.npz": "71f1801a6b707e0240e8be0d8c9e9f585a8795c0cd0c357d487d6b829a108619",
+        "supplements/reactors/results/traces/EB_gradient_Q_exchange_servo_down.npz": "9ea2dcafaa8cac96f3aaf82dec0280bb45bbf59e46a90b9e0558bdb91ad5f74d",
+        "supplements/reactors/results/traces/EB_gradient_Q_exchange_servo_up.npz": "7d45777e41767d25724bdfe1dd3e722252f38fda3c68cff945b4008628d832ba",
+        "supplements/reactors/results/traces/EB_gradient_Q_exchange_short.npz": "57d1812aff79608e496d611d0ad7eb2062c0b00c24736342cea066d2b090eae6",
+        "supplements/reactors/results/traces/EB_gradient_Q_exchange_small_feed_up.npz": "026b901b6b0cf8346d093c93adb163b57673e364a798443db01e8d50d4605574",
+        "supplements/reactors/results/traces/EB_gradient_Q_thermal_tangent_central.npz": "fcddee639298f9d142e10d104c104b0d9c6222c3ddc79db3325c97e4f6fe7041"
+      }
+    },
+    {
+      "name": "reactors-13.zip",
+      "sha256": "bc7f77bd6893d40aad9fdcc77db42f7b9c4a72b6044e3638eabdc5b65999b9ef",
+      "files": {
+        "supplements/reactors/results/traces/EB_gradient_Q_thermal_tangent_immediate.npz": "ce645f0f5a461b7beb18df2763af57c563466facf241c18f0f5a6dd117e6835b",
+        "supplements/reactors/results/traces/EB_gradient_Q_thermal_tangent_large_feed_down.npz": "34acf9814b49c079e872134d83a6f462c2ee97272997d8dd45eb633dbcbf2e90",
+        "supplements/reactors/results/traces/EB_gradient_Q_thermal_tangent_long.npz": "7100e40744435832e7dcc2fead5774f947bf14a87a7398a0f43362b3809b1b38",
+        "supplements/reactors/results/traces/EB_gradient_Q_thermal_tangent_pilot.npz": "010a3ca2d644fb2c2ad4ee610abc8cc784060ce6461d3ab227e066dd1cad83dd",
+        "supplements/reactors/results/traces/EB_gradient_Q_thermal_tangent_servo_down.npz": "1c075ac00980cd0270c7d51b9f5f4b0442bb21acfd8b49d3591805b0efe09832",
+        "supplements/reactors/results/traces/EB_gradient_Q_thermal_tangent_servo_up.npz": "8883795c54e08bec3935e267be3c16947d11e131411630fff8dacfbca6591f50"
+      }
+    },
+    {
+      "name": "reactors-14.zip",
+      "sha256": "a5303e4d2cd039274f5677578f0b55180aac27fbd8959e0d1902e59e4ef6e2ad",
+      "files": {
+        "supplements/reactors/results/traces/EB_gradient_Q_thermal_tangent_short.npz": "1204fe281d390b17fc7aad9ba887ce7f8c87760ae0f5ea750058d063b8efd504",
+        "supplements/reactors/results/traces/EB_gradient_Q_thermal_tangent_small_feed_up.npz": "fdcc55b60c658e707e1dd883dd8ec018e8e3884ee584da08f3e6ccb30eb281d5",
+        "supplements/reactors/results/traces/PG_M0_null_central.npz": "332db6f35ee01401776ed74adf219209b6c592b8bfe06f3152eaf7d938b40c7c",
+        "supplements/reactors/results/traces/PG_M0_null_immediate.npz": "fcf0292ba4477f6ee8d1df580780efbe798c1bfeef2b570490165c2623b282b9",
+        "supplements/reactors/results/traces/PG_M0_null_large_feed_down.npz": "ce4dc223d8c4eda81806295101ca51d6a66ce5ee5515de9ac8defe033c9d1bbe",
+        "supplements/reactors/results/traces/PG_M0_null_long.npz": "5f77e455b000037e3c2029cc646877ba7dbf25808fc6cccea1693ff86c8fa9c4",
+        "supplements/reactors/results/traces/PG_M0_null_pilot.npz": "980cc17269b847e1157b0715a6e478d214748580d0731d25b972bfa9a7785c73"
+      }
+    },
+    {
+      "name": "reactors-15.zip",
+      "sha256": "6e9f5be6d6e53237860b6f63a4001d5b107d7059de55e3f20b8409484a31584f",
+      "files": {
+        "supplements/reactors/results/traces/PG_M0_null_servo_down.npz": "e0ca13dd53a4ac6cdb6e4bdb1237c8e43b9895ffb62f546d6bb8054b94f4a4a5",
+        "supplements/reactors/results/traces/PG_M0_null_servo_up.npz": "a1c88a66e269c54c2ea54d28ad7262068975edfec946d49e6e4cb7c9ac929137",
+        "supplements/reactors/results/traces/PG_M0_null_short.npz": "f2b0c9758c5ddde631fc47a74ba5389bb5f5151e9fcde5bd91f8d6a6eedd71bd",
+        "supplements/reactors/results/traces/PG_M0_null_small_feed_up.npz": "f59437fd12bf4d72f3d6fa07d12c486dc18ef4df22bbf65f4c0108afb0064d84",
+        "supplements/reactors/results/traces/PG_M0_visible_central.npz": "580699071ec688494c42f6f0321a9f419c1a53f08cff48bbd2ce4208e565ccf9",
+        "supplements/reactors/results/traces/PG_M0_visible_immediate.npz": "007f367266dc48b197cd6817263ba2b88da33f7f1aa4d477fc4bae03cc938f9c",
+        "supplements/reactors/results/traces/PG_M0_visible_large_feed_down.npz": "dbc1e9da439f1251dc404436a4de787b1d0c6e49f60c681766631891d5602224"
+      }
+    },
+    {
+      "name": "reactors-16.zip",
+      "sha256": "585e0b0cf9b7045b0cb44905a890e05eefd4c7155c29d3335b6a3799aa89c2f0",
+      "files": {
+        "supplements/reactors/results/traces/PG_M0_visible_long.npz": "3504109ba82a3621f7d9d0308b46b323ae97bd1fee2f28364901a43f505eb678",
+        "supplements/reactors/results/traces/PG_M0_visible_pilot.npz": "5f96e50ae92d91c616817fd43a8d786833748a2e65854ff4f89681fe1e9d251a",
+        "supplements/reactors/results/traces/PG_M0_visible_servo_down.npz": "4d50be8748727bb22cd9ad42c5fc7205194f0c945b6048e6e01efca6a34534dc",
+        "supplements/reactors/results/traces/PG_M0_visible_servo_up.npz": "44e95b9f220f538ed7e1d70d817041c391ba574b1e267593bedcf38984095fe2",
+        "supplements/reactors/results/traces/PG_M0_visible_short.npz": "391ae83b38447ba2a90810a241d64effcf2533bb5a79c2fe065925f650213fad",
+        "supplements/reactors/results/traces/PG_M0_visible_small_feed_up.npz": "6ce17bebb6317c796664c754a117aed945b7b4fdb42c51d9761d9e5e404bd802",
+        "supplements/reactors/results/validation_groups.csv": "4c3ecd1be8177d1c9cb245a74b2ab672e8efb0b72fa1054d0dbd82c45542e112"
+      }
+    },
+    {
+      "name": "reactors-17.zip",
+      "sha256": "35432d767459bc77052faa163906da16f06e317206f6864cd00786241579e955",
+      "files": {
+        "supplements/reactors/results/verification.csv": "5309d3654eb464504f84157b5da83c4916c2dde32eb9fc41b43f79292af15af1",
+        "supplements/reactors/results/verification.json": "36d85fc1fd51642e177adcecdf4f825f21dd8b9c17177d79c37bec22e6e87d65"
+      }
+    },
+    {
+      "name": "review-01.zip",
+      "sha256": "866c52b701c59d65367e3464bdc34e006c30bd779945fe49c7112fbfaa4330a2",
+      "files": {
+        "supplements/review/audit_checks.json": "e76a7dada24e9fe54430ab11b933ec48f8ad58b0b0429e53e2cc9edfd943d940",
+        "supplements/review/gaussian_probe_price.csv": "807c20b7d1cc2f87f1d90bfa524f8cc6640e237b986d22615c476c45920d5395",
+        "supplements/review/independent_menu.csv": "4588f56ca9a6fdf44668f51a2db52e0e8963131e6af44f863f0d3a872d2e9a71",
+        "supplements/review/terminal_counterexample.csv": "5ec2621e1d4df1126ff849d2d147ab89760609c8d36862dbbb3b0e8367ff1e26"
+      }
+    },
+    {
+      "name": "verification-01.zip",
+      "sha256": "c3014afb4e7974830c69828b728d33f706a87b3c3f06096d1237cfa614631ee4",
+      "files": {
+        "supplements/verification/curvatura_multiplas_acoes.csv": "1433b15f416b2056a321a7b5225f8199d4c3b2e91b956b7b655470d8ae925019",
+        "supplements/verification/verification_exact.json": "1012cccca45b3e15a5e1dc048c7c3e9c7973bbfefaa5a9bd199cf1003d347e57",
+        "supplements/verification/verification_short_horizon.csv": "5fa6e9a8b0d5772ac2271929674f39479de06edff031785e1242034a1349c521",
+        "supplements/verification/verification_smt.json": "3eb1df56bbf78a5bb03c00047eebfe3aafa7e8d2098b35be3676b039d89bac21"
+      }
+    }
+  ]
+}

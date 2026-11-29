@@ -1,0 +1,12 @@
+; The sharp scalar overlap inequality when x=min(x,y); exchange labels otherwise.
+(set-logic QF_NRA)
+(declare-const x Real)
+(declare-const y Real)
+(declare-const a Real)
+(declare-const b Real)
+(declare-const u Real)
+(define-fun sq ((z Real)) Real (* z z))
+(assert (and (>= x 0) (>= y x)))
+(assert (< (* 2 (+ (* x (sq (- u a))) (* y (sq (- u b)))))
+           (* x (sq (- a b)))))
+(check-sat)

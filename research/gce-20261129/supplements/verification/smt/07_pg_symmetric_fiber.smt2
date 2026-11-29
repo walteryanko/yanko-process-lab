@@ -1,0 +1,10 @@
+; Squared-error lower bound and tightness for a same-history pair +/- a, any center.
+(set-logic QF_NRA)
+(declare-const m Real)
+(declare-const r Real)
+(declare-const a Real)
+(declare-const s Real)
+(define-fun sq ((z Real)) Real (* z z))
+(assert (not (= (+ (sq (- (+ m (* a s)) r)) (sq (- (- m (* a s)) r)))
+                (* 2 (+ (sq (- m r)) (* (sq a) (sq s)))))))
+(check-sat)
