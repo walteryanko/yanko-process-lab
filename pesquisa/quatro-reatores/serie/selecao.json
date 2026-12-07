@@ -1,0 +1,28 @@
+{
+  "estimator": "EKF3_q07",
+  "controller": "traj_move",
+  "e_params": 0.07,
+  "c_params": [
+    1.0,
+    0.025,
+    0.4
+  ],
+  "train_family": [
+    "EKF3",
+    "traj_move"
+  ],
+  "holdout_seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011
+  ]
+}

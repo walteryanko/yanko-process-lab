@@ -1,0 +1,14 @@
+reactor,controller,estimator_dev,estimator_test,same,test_S_estimator_dev,test_S_estimator_test
+exotermico,INV-12,EKF-heat,EKF-heat,True,0.9659838647689809,0.9659838647689809
+exotermico,INV-6,EKF-heat,EKF-heat,True,0.9660571505288186,0.9660571505288186
+exotermico,PI-fast,EKF-heat,EKF-heat,True,0.9653982632009931,0.9653982632009931
+exotermico,PI-source,EKF-heat,EKF-heat,True,1.0,1.0
+serie,terminal,EKF3,EKF3,True,0.9765027725301755,0.9765027725301755
+serie,traj,EKF3,EKF3,True,0.6242530008336215,0.6242530008336215
+serie,traj_move,EKF3,EKF3,True,0.6134379450025844,0.6134379450025844
+batelada,economico,ekf_cinetico,ekf_cinetico,True,0.5223490441968888,0.5223490441968888
+batelada,realimenta_A,ekf_cinetico,preditor,False,1.256246549049431,1.1255941305755148
+batelada,receita,ekf_cinetico,ekf_cinetico,True,1.0,1.0
+neutralizacao,LCN,bank6,bank6,True,1.0,1.0
+neutralizacao,PI,bank6,bank6,True,0.6900843775886004,0.6900843775886004
+neutralizacao,inv050,bank6,bank6,True,0.6188966987591678,0.6188966987591678

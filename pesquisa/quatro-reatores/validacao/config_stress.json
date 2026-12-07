@@ -1,0 +1,64 @@
+{
+  "Exotérmico": {
+    "csv": "exotermico/stress.csv",
+    "rename": {
+      "phase": "split",
+      "rmse": "est",
+      "iae": "ctrl"
+    },
+    "splits": [
+      "stress"
+    ],
+    "candidate_from": [
+      "estimator",
+      "controller"
+    ],
+    "baseline": "LKF-load|PI-source",
+    "winner": "EKF-heat:0.20|PI-fast",
+    "factorial": {
+      "E0C0": "LKF-load|PI-source",
+      "E1C0": "EKF-heat:0.20|PI-source",
+      "E0C1": "LKF-load|PI-fast",
+      "E1C1": "EKF-heat:0.20|PI-fast"
+    }
+  },
+  "Batelada": {
+    "csv": "batelada/episodes.csv",
+    "rename": {
+      "phase": "split",
+      "rmse": "est",
+      "regret": "ctrl"
+    },
+    "splits": [
+      "ood"
+    ],
+    "independent_scenarios": true,
+    "candidate_from": [
+      "estimator",
+      "controller"
+    ],
+    "baseline": "ekf_fixo|receita",
+    "winner": "ekf_cinetico|economico",
+    "factorial": {
+      "E0C0": "ekf_fixo|receita",
+      "E1C0": "ekf_cinetico|receita",
+      "E0C1": "ekf_fixo|economico",
+      "E1C1": "ekf_cinetico|economico"
+    }
+  },
+  "Neutralização": {
+    "csv": "neutralizacao/sensitivity.csv",
+    "rename": {
+      "pair": "candidate",
+      "rmse": "est",
+      "control": "ctrl",
+      "case": "split"
+    },
+    "splits": [
+      "acid_uncertain"
+    ],
+    "constant_scenario": "ácido incerto",
+    "baseline": "baseline",
+    "winner": "winner"
+  }
+}

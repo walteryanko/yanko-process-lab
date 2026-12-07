@@ -1,0 +1,24 @@
+{
+  "samples": 512,
+  "repeats": 240,
+  "max_jacobian_absolute_error": 3.047576635495375e-09,
+  "gcc": "14.2.0",
+  "numpy": "2.3.5",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "threads_inside_C_kernel": 1,
+  "dense": {
+    "p50_ns_per_matrix": 81.0791015625,
+    "p95_ns_per_matrix": 127.76962890624998,
+    "max_relative_frobenius_error": 1.8171900947894734e-16
+  },
+  "sparse": {
+    "p50_ns_per_matrix": 74.64453125,
+    "p95_ns_per_matrix": 117.07724609374999,
+    "max_relative_frobenius_error": 2.4524424761272373e-16
+  },
+  "restricted": {
+    "p50_ns_per_matrix": 56.609375,
+    "p95_ns_per_matrix": 106.43759765624999,
+    "max_relative_frobenius_error": 2.33502674407961e-16
+  }
+}

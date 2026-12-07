@@ -1,0 +1,16 @@
+tabela,linhas,colunas_auditadas
+exotermico/validation.csv,1296,15
+exotermico/follow_on.csv,400,15
+serie/test.csv,432,8
+serie/patamar_longo.csv,2,10
+batelada/episodes.csv,864,20
+batelada/secondary_test_episodes.csv,288,11
+neutralizacao/episodes.csv,1040,8
+neutralizacao/sensitivity.csv,240,7
+neutralizacao/source_comparison.csv,19,5
+metodo/grade_inicial_harmonizada.csv,40,10
+metodo/resultados_busca.csv,16,11
+metodo/mensagens_resumo.csv,4,10
+validacao/holdout_summary.csv,4,20
+validacao/factorial.csv,8,10
+validacao/stress_holdout_summary.csv,3,20

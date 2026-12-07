@@ -1,0 +1,53 @@
+{
+  "origin": "devised after first holdout; all retesting uses new seeds",
+  "margin": 0.01,
+  "seeds": [
+    1009,
+    1013,
+    1031,
+    1033,
+    1049,
+    1051,
+    1069,
+    1087,
+    1091,
+    1097,
+    1103,
+    1109,
+    1117,
+    1123,
+    1129,
+    1151
+  ],
+  "primary": [
+    "EKF-heat:0.20",
+    "PI-fast"
+  ],
+  "secondary": [
+    "EKF-heat",
+    "INV-12"
+  ],
+  "rule": "among development max ratios <= best score + 0.01 minimize development mean IAE",
+  "grid": [
+    [
+      "EKF-heat",
+      "INV-12"
+    ],
+    [
+      "EKF-heat",
+      "PI-source"
+    ],
+    [
+      "EKF-heat:0.20",
+      "PI-fast"
+    ],
+    [
+      "LKF-load",
+      "INV-12"
+    ],
+    [
+      "LKF-load",
+      "PI-source"
+    ]
+  ]
+}

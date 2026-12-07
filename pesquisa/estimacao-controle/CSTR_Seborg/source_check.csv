@@ -1,0 +1,2 @@
+c_source_ic_after_10min,t_source_ic_after_10min,c_error_vs_dop853,t_error_vs_dop853,c_eq_cold,t_eq_cold,max_abs_error_structured_vs_dense_mixing
+0.8776057594364858,324.45894878409587,4.235500838944972e-13,2.6545876607997343e-11,0.8775053571797591,324.4583655494072,5.684341886080802e-14

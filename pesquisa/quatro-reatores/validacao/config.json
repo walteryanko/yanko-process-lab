@@ -1,0 +1,95 @@
+{
+  "Exotérmico": {
+    "csv": "exotermico/validation.csv",
+    "rename": {
+      "phase": "split",
+      "rmse": "est",
+      "iae": "ctrl"
+    },
+    "splits": [
+      "validation"
+    ],
+    "candidate_from": [
+      "estimator",
+      "controller"
+    ],
+    "baseline": "LKF-load|PI-source",
+    "winner": "EKF-heat:0.20|PI-fast",
+    "factorial": {
+      "E0C0": "LKF-load|PI-source",
+      "E1C0": "EKF-heat:0.20|PI-source",
+      "E0C1": "LKF-load|PI-fast",
+      "E1C1": "EKF-heat:0.20|PI-fast"
+    }
+  },
+  "Neutralização": {
+    "csv": "neutralizacao/episodes.csv",
+    "rename": {
+      "rmse": "est",
+      "control": "ctrl"
+    },
+    "splits": [
+      "holdout"
+    ],
+    "constant_scenario": "perfis sorteados",
+    "candidate_from": [
+      "estimator",
+      "controller"
+    ],
+    "baseline": "nominal|LCN",
+    "winner": "bank3|inv085",
+    "factorial": {
+      "E0C0": "nominal|LCN",
+      "E1C0": "bank3|LCN",
+      "E0C1": "nominal|inv085",
+      "E1C1": "bank3|inv085"
+    }
+  },
+  "Batelada": {
+    "csv": "batelada/episodes.csv",
+    "rename": {
+      "phase": "split",
+      "rmse": "est",
+      "regret": "ctrl"
+    },
+    "splits": [
+      "test"
+    ],
+    "independent_scenarios": true,
+    "candidate_from": [
+      "estimator",
+      "controller"
+    ],
+    "baseline": "ekf_fixo|receita",
+    "winner": "ekf_cinetico|economico",
+    "factorial": {
+      "E0C0": "ekf_fixo|receita",
+      "E1C0": "ekf_cinetico|receita",
+      "E0C1": "ekf_fixo|economico",
+      "E1C1": "ekf_cinetico|economico"
+    }
+  },
+  "Van de Vusse": {
+    "csv": "serie/test.csv",
+    "rename": {
+      "phase": "split",
+      "RMSE": "est",
+      "IAE": "ctrl"
+    },
+    "splits": [
+      "test"
+    ],
+    "candidate_from": [
+      "estimator",
+      "controller"
+    ],
+    "baseline": "OL|terminal",
+    "winner": "EKF3_q07|traj_move",
+    "factorial": {
+      "E0C0": "OL|terminal",
+      "E1C0": "EKF3_q07|terminal",
+      "E0C1": "OL|traj_move",
+      "E1C1": "EKF3_q07|traj_move"
+    }
+  }
+}

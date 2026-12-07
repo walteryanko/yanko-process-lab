@@ -6,6 +6,10 @@ An educational nonlinear process simulator connecting chemical engineering, cont
 
 This repository contains the real numerical core and CLI tests extracted from that application. The full website is not included: thesis files, reference figures, fonts and other frontend assets still require a distribution review.
 
+## Research collections
+
+[Experiments, code, tables and branch downloads (PT-BR)](pesquisa/README.md).
+
 ## Problem and academic origin
 
 Temperatures are measurable, but internal species concentrations may not be directly available. A six-state continuous stirred-tank reactor with a cooling coil provides a concrete way to study nonlinear dynamics, state observers, virtual sensors and feedback control.

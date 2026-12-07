@@ -1,0 +1,88 @@
+{
+  "initial_winner": [
+    "EKF-heat",
+    "PI-fast"
+  ],
+  "winner": [
+    "EKF-heat:0.20",
+    "PI-fast"
+  ],
+  "objective": "min max of ratios of mean episode RMSE and mean episode IAE to BASE (equally weighted scenarios)",
+  "coarse_grid": [
+    [
+      "LKF-load",
+      "EKF",
+      "EKF-heat",
+      "EKF-feed"
+    ],
+    [
+      "PI-source",
+      "PI-fast",
+      "INV-6",
+      "INV-12"
+    ]
+  ],
+  "extra_grid": [
+    [
+      "EKF-heat:0.20",
+      "PI-fast"
+    ],
+    [
+      "EKF-heat:1.0",
+      "PI-fast"
+    ],
+    [
+      "MIX:0.002",
+      "INV-12"
+    ],
+    [
+      "MIX:0.002",
+      "INV-6"
+    ],
+    [
+      "MIX:0.002",
+      "PI-fast"
+    ],
+    [
+      "MIX:0.002",
+      "PI-source"
+    ],
+    [
+      "MIX:0.02",
+      "INV-12"
+    ],
+    [
+      "MIX:0.02",
+      "INV-6"
+    ],
+    [
+      "MIX:0.02",
+      "PI-fast"
+    ],
+    [
+      "MIX:0.02",
+      "PI-source"
+    ]
+  ],
+  "dev_seeds": [
+    11,
+    23,
+    37,
+    41,
+    59
+  ],
+  "test_seeds": [
+    103,
+    107,
+    127,
+    137,
+    149,
+    163,
+    181,
+    191,
+    211,
+    227,
+    239,
+    257
+  ]
+}

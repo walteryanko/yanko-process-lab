@@ -1,0 +1,5 @@
+reator,teto_dev,pares_elegiveis,pares_triagem,episodios_dev,episodios_teste,estimador,controlador,razao_TV_dev,razao_RMSE_teste,razao_erro_controle_teste,razao_TV_teste
+exotermico,1.1,10,16,20,48,EKF-heat,INV-6,0.9222795038527897,0.9660571505288186,0.631909761178521,0.9327025657785027
+serie,1.1,6,9,9,36,OL,terminal,1.0,1.0,1.0,1.0
+batelada,1.1,8,9,18,72,ekf_cinetico,realimenta_A,0.9747843488372645,0.2258725076111086,1.256246549049431,1.003299580450122
+neutralizacao,1.1,2,6,12,40,bank6,LCN,1.0,0.3284769081401686,1.0,1.0

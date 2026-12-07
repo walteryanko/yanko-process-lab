@@ -1,0 +1,4 @@
+case,scenario,episodes,win_both,gain_est_pct,gain_ctrl_pct,positive_both
+Exotérmico,stress,12,4,-1.2569119598983218,48.24756044166247,False
+Batelada,mudanca_intrabat,24,11,49.11506418445967,6.204383866626523,True
+Neutralização,ácido incerto,40,4,-67.38351694938177,43.856253596571,False

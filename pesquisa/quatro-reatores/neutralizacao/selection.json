@@ -1,0 +1,30 @@
+{
+  "baseline": [
+    "nominal",
+    "LCN"
+  ],
+  "stage1": [
+    "bank6",
+    "inv050"
+  ],
+  "winner": [
+    "bank3",
+    "inv085"
+  ],
+  "estimators": {
+    "nominal": null,
+    "bank6": 6.0,
+    "bank3": 3.0,
+    "bank12": 12.0
+  },
+  "controllers": {
+    "LCN": null,
+    "PI": null,
+    "inv050": 0.5,
+    "inv025": 0.25,
+    "inv085": 0.85
+  },
+  "rule": "lexicographic worst ratio, sum of ratios, dataframe order",
+  "ntrain": 12,
+  "ntest": 40
+}

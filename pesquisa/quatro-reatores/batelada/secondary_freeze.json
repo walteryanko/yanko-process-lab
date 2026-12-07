@@ -1,0 +1,13 @@
+{
+  "alpha": 0.35,
+  "threshold": 0.00025,
+  "worst": 0.7605210014099301,
+  "R_E_formacao_rapida": 0.1581189148299479,
+  "R_C_formacao_rapida": 0.47051104131430105,
+  "R_E_formacao_lenta": 0.1682189828863488,
+  "R_C_formacao_lenta": 0.7605210014099301,
+  "R_E_perda_intensa": 0.6282631275062291,
+  "R_C_perda_intensa": 0.6938348454842698,
+  "R_E_all": 0.2184966293312715,
+  "R_C_all": 0.662877916069555
+}

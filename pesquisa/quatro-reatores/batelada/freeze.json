@@ -1,0 +1,25 @@
+{
+  "estimator": "ekf_cinetico",
+  "controller": "economico",
+  "config": {
+    "prior": 0.38,
+    "period": 2,
+    "kp": 65.0
+  },
+  "selection": {
+    "estimator": "ekf_cinetico",
+    "controller": "economico",
+    "R_E": 0.2012948942810151,
+    "R_C": 0.44832489972398804,
+    "score": 0.44832489972398804,
+    "tie": 0.32480989700250157,
+    "prior": 0.38,
+    "period": 2,
+    "kp": 65.0,
+    "variant": 6
+  },
+  "reference": [
+    "ekf_fixo",
+    "receita"
+  ]
+}

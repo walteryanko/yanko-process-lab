@@ -1,0 +1,162 @@
+{
+  "exotermico": {
+    "base": [
+      "LKF-load",
+      "PI-source"
+    ],
+    "estimators": [
+      "LKF-load",
+      "EKF",
+      "EKF-heat",
+      "EKF-feed"
+    ],
+    "controllers": [
+      "PI-source",
+      "PI-fast",
+      "INV-6",
+      "INV-12"
+    ],
+    "columns": {
+      "e": "estimator",
+      "c": "controller",
+      "rmse": "rmse",
+      "control": "iae"
+    },
+    "episode": [
+      "scenario",
+      "seed"
+    ],
+    "development": {
+      "files": [
+        "exotermico/development.csv"
+      ],
+      "filters": {}
+    },
+    "holdout": {
+      "files": [
+        "exotermico/validation.csv"
+      ],
+      "filters": {}
+    }
+  },
+  "serie": {
+    "base": [
+      "OL",
+      "terminal"
+    ],
+    "estimators": [
+      "OL",
+      "EKF2",
+      "EKF3"
+    ],
+    "controllers": [
+      "terminal",
+      "traj",
+      "traj_move"
+    ],
+    "columns": {
+      "e": "estimator",
+      "c": "controller",
+      "rmse": "RMSE",
+      "control": "IAE"
+    },
+    "episode": [
+      "scenario",
+      "seed"
+    ],
+    "development": {
+      "files": [
+        "serie/train.csv"
+      ],
+      "filters": {}
+    },
+    "holdout": {
+      "files": [
+        "serie/test.csv"
+      ],
+      "filters": {}
+    }
+  },
+  "batelada": {
+    "base": [
+      "ekf_fixo",
+      "receita"
+    ],
+    "estimators": [
+      "ekf_fixo",
+      "preditor",
+      "ekf_cinetico"
+    ],
+    "controllers": [
+      "receita",
+      "realimenta_A",
+      "economico"
+    ],
+    "columns": {
+      "e": "estimator",
+      "c": "controller",
+      "rmse": "rmse",
+      "control": "regret"
+    },
+    "episode": [
+      "scenario",
+      "seed"
+    ],
+    "development": {
+      "files": [
+        "batelada/development.csv"
+      ],
+      "filters": {
+        "phase": [
+          "screen"
+        ]
+      }
+    },
+    "holdout": {
+      "files": [
+        "metodo/batelada_holdout_grade_inicial.csv"
+      ],
+      "filters": {}
+    }
+  },
+  "neutralizacao": {
+    "base": [
+      "nominal",
+      "LCN"
+    ],
+    "estimators": [
+      "nominal",
+      "bank6"
+    ],
+    "controllers": [
+      "LCN",
+      "PI",
+      "inv050"
+    ],
+    "columns": {
+      "e": "estimator",
+      "c": "controller",
+      "rmse": "rmse",
+      "control": "control"
+    },
+    "episode": [
+      "seed"
+    ],
+    "development": {
+      "files": [
+        "neutralizacao/initial.csv"
+      ],
+      "filters": {}
+    },
+    "holdout": {
+      "files": [
+        "neutralizacao/episodes.csv"
+      ],
+      "filters": {
+        "split": [
+          "holdout"
+        ]
+      }
+    }
+  }
+}
